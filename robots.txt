@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /oauth2/
 
 Sitemap: https://saffronstill.com/sitemap.xml
