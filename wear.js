@@ -398,7 +398,7 @@ window.WEAR = {
   window.wearBox = function (p) {
     var w = window.WEAR[p.s];
     if (!w) {
-      return '<div class="wearers"><h2>What wearers say</h2><p class="src">No wearer reviews yet for this one.</p></div>';
+      return '<div class="wearers"><h2>What wearers say</h2><p class="src">No wearer reviews yet for this one. Bought it? Rate it in the scent scorecard below.</p></div>';
     }
     return '<div class="wearers"><h2>What wearers say</h2><p class="src">Summary of ' + e(w.src) + '.</p><dl>' +
       w.pts.map(function (x) { return '<dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd>'; }).join("") +

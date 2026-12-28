@@ -858,7 +858,7 @@ function renderProduct(p){
   if(!sim.length&&p.g){sim=perf.filter(function(x){return x.g===p.g&&x!==p&&house.indexOf(x)<0;}).slice(0,4);}
   if(sim.length){$("product").insertAdjacentHTML("beforeend",'<div class="more"><h2>If you like this, try</h2><div class="grid">'+sim.map(card).join("")+'</div></div>');}
   if(house.length){$("product").insertAdjacentHTML("beforeend",'<div class="more"><h2>More from '+esc(p.b)+'</h2><div class="grid">'+house.map(card).join("")+'</div></div>');}
-  if(p.t!=="s"){remember(p);}
+  if(p.t!=="s"){remember(p);if(!(window.WEAR&&window.WEAR[p.s])){scoreCard(p);}}
   $("product").dataset.i=p.i;
 }
 $("product").addEventListener("click",function(e){
