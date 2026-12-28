@@ -111,6 +111,275 @@ window.WEAR = {
     "Strong performance for the price. They call it a summer scent."
    ]
   ]
+ },
+ "sharaf-the-club-by-zimaya-mens-extrait-de-parfum-100ml": {
+  "src": "1 Lyko buyer review (5 out of 5)",
+  "pts": [
+   [
+    "Longevity",
+    "The reviewer says it lasted all day."
+   ],
+   [
+    "Liked",
+    "Fresh, and worth the money."
+   ]
+  ]
+ },
+ "amber-empire-by-french-avenue-mens-eau-de-parfum-100ml": {
+  "src": "Notino UK buyer ratings: 4.0 out of 5 from 3 ratings, plus 1 Parfumo member review",
+  "pts": [
+   [
+    "Longevity",
+    "The Parfumo reviewer scored it 9 out of 10."
+   ],
+   [
+    "Projection",
+    "Strong, leaving a dense cloud of scent."
+   ],
+   [
+    "Liked",
+    "A rich, very sweet, resinous amber and spice scent, good value, with a heavy bottle."
+   ],
+   [
+    "Watch out for",
+    "Not especially complex, and can come across a little synthetic."
+   ],
+   [
+    "Best for",
+    "Autumn and winter."
+   ]
+  ]
+ },
+ "artisan-blu-by-anfar-1950-mens-extrait-de-parfum-100ml": {
+  "src": "1 Parfumo member review",
+  "pts": [
+   [
+    "Projection",
+    "Strong. The reviewer says it performs well."
+   ],
+   [
+    "Liked",
+    "A fresh, soapy citrus and tea scent with cinnamon that got compliments at work."
+   ],
+   [
+    "Watch out for",
+    "The sprayer isn't pressurised, though it still sprays well."
+   ]
+  ]
+ },
+ "kiss-by-rayhaan-womens-eau-de-parfum-100ml": {
+  "src": "1 Parfumo member review",
+  "pts": [
+   [
+    "Liked",
+    "A juicy strawberry opening that settles into creamy praline and coconut. The reviewer says it smells more expensive than it is."
+   ]
+  ]
+ },
+ "glorious-oud-by-french-avenue-unisex-extrait-de-parfum-80ml": {
+  "src": "Parfumo member ratings: scent 8.2 out of 10 (7 ratings), longevity 7.8 (5 ratings)",
+  "pts": [
+   [
+    "Longevity",
+    "Rated well above average by a small group of members."
+   ],
+   [
+    "Liked",
+    "Very smooth, with a lively spicy opening that settles warmer and rounder. Very good value."
+   ],
+   [
+    "Watch out for",
+    "A rich oud style that suits people who already like oriental scents."
+   ],
+   [
+    "Best for",
+    "Autumn, winter and cool evenings."
+   ]
+  ]
+ },
+ "bound-by-sapil-mens-eau-de-toilette-100ml": {
+  "src": "Notino UK buyer ratings: 4.3 out of 5 from 30 ratings, plus 1 Parfumo member review",
+  "pts": [
+   [
+    "Longevity",
+    "Moderate. The Parfumo reviewer rated it 6 out of 10."
+   ],
+   [
+    "Projection",
+    "Strong. The same reviewer rated it 9 out of 10."
+   ],
+   [
+    "Liked",
+    "Nutmeg and lavender over a warm tonka and leather base, slightly sweet."
+   ],
+   [
+    "Best for",
+    "Evenings."
+   ]
+  ]
+ },
+ "tubbees-candy-pop-and-berry-blast-unisex-eau-de-parfum-50ml": {
+  "src": "Parfumo member ratings for Candy Pop (no reviews found for Berry Blast): longevity 6.7 out of 10 (9 ratings), sillage 6.3 (8), scent 6.7 (10)",
+  "pts": [
+   [
+    "Longevity",
+    "About average."
+   ],
+   [
+    "Projection",
+    "Moderate."
+   ],
+   [
+    "Liked",
+    "A tangy, fruity-sweet opening. Fine for the price."
+   ],
+   [
+    "Watch out for",
+    "Some say it turns into an ordinary fruity floral once the opening fades."
+   ]
+  ]
+ },
+ "french-avenue-azzure-aoud-eau-de-parfum-100ml": {
+  "src": "Notino France buyer reviews: 4.0 out of 5 from 30 ratings (longevity 4.6 out of 5, intensity 4.9 out of 5), plus 1 Parfumo member review",
+  "pts": [
+   [
+    "Longevity",
+    "Rated highly. The Parfumo reviewer got about 10 hours on skin, longer on clothes."
+   ],
+   [
+    "Projection",
+    "Strong. Wearers say 2 to 3 sprays is enough."
+   ],
+   [
+    "Liked",
+    "A fruity opening that turns into a darker, spicy, smoky leather and oud base. Good value."
+   ],
+   [
+    "Watch out for",
+    "A few found it too woody or dark, and there are some one-star ratings with no reason given."
+   ],
+   [
+    "Best for",
+    "Autumn and winter, or lightly all year."
+   ]
+  ]
+ },
+ "ancient-oud-private-edition-by-anfar-1950-unisex-eau-de-parfum-100ml": {
+  "src": "1 Parfumo member rating",
+  "pts": [
+   [
+    "Longevity",
+    "Moderate: 6 out of 10 from that member."
+   ],
+   [
+    "Projection",
+    "Moderate: 6 out of 10."
+   ],
+   [
+    "Liked",
+    "Juicy orange and sweet rose with a hint of cinnamon over a soft, easy oud."
+   ]
+  ]
+ },
+ "taraf-black-by-zimaya-mens-eau-de-parfum-100ml": {
+  "src": "Notino UK buyer reviews: 4.4 out of 5 from 14 ratings (longevity 3.5 out of 5, intensity 3.8 out of 5)",
+  "pts": [
+   [
+    "Longevity",
+    "Split. Some say it lasts well, others needed a top-up during the day."
+   ],
+   [
+    "Projection",
+    "Fairly strong for the first hour or so, then closer to the skin."
+   ],
+   [
+    "Liked",
+    "Sweet, spicy and masculine. Good value."
+   ],
+   [
+    "Watch out for",
+    "Several felt longevity and projection were limited."
+   ],
+   [
+    "Best for",
+    "Office, everyday wear and gifts."
+   ]
+  ]
+ },
+ "terra-by-rayhaan-unisex-eau-de-parfum-100ml": {
+  "src": "Parfumo member ratings: longevity 8.6 out of 10 (677 ratings), sillage 8.4 (678), scent 8.2 (736), value 9.3 (656)",
+  "pts": [
+   [
+    "Longevity",
+    "Strong. One wearer gets 7 to 8 hours, and it lingers on clothes into the next day."
+   ],
+   [
+    "Projection",
+    "Strong."
+   ],
+   [
+    "Liked",
+    "A smooth opening and a deep, spicy, slightly sweet vanilla drydown. Some say it gets compliments."
+   ],
+   [
+    "Watch out for",
+    "Some find the opening too spicy, or the drydown a little sweet or synthetic."
+   ],
+   [
+    "Best for",
+    "Cooler weather. Leans masculine but suits anyone."
+   ]
+  ]
+ },
+ "sabbia-by-anfar-1950-unisex-extrait-de-parfum-100ml": {
+  "src": "Parfumo member ratings: longevity 9.1 out of 10 (11 ratings), sillage 9.0 (11), scent 8.3 (10)",
+  "pts": [
+   [
+    "Longevity",
+    "Very long-lasting."
+   ],
+   [
+    "Projection",
+    "Very strong."
+   ],
+   [
+    "Liked",
+    "The oud and incense are softer than expected."
+   ],
+   [
+    "Watch out for",
+    "One wearer suggests trying it before buying a full bottle."
+   ]
+  ]
+ },
+ "rayan-black-by-al-rehab-unisex-eau-de-parfum-50ml": {
+  "src": "1 Parfumo member review",
+  "pts": [
+   [
+    "Longevity",
+    "Noticeable for 2 to 3 hours, then close to the skin for another 5 to 6."
+   ],
+   [
+    "Projection",
+    "Moderate."
+   ],
+   [
+    "Liked",
+    "A sweet musk, sandalwood and vanilla base at a very fair price."
+   ],
+   [
+    "Watch out for",
+    "The reviewer found it a little synthetic after a few wears."
+   ],
+   [
+    "Best for",
+    "Autumn and winter, work or dates."
+   ]
+  ]
+ },
+ "taraf-white-by-zimaya-womens-eau-de-parfum-100ml": {
+  "src": "Notino UK buyer ratings: 4.2 out of 5 from 4 ratings (no written reviews yet)",
+  "pts": []
  }
 };
 
@@ -129,7 +398,7 @@ window.WEAR = {
   window.wearBox = function (p) {
     var w = window.WEAR[p.s];
     if (!w) {
-      return '<div class="wearers"><h2>What wearers say</h2><p class="src">No wearer reviews yet. Bought this one? Rate it in the scent scorecard on this page. It helps the next buyer.</p></div>';
+      return '<div class="wearers"><h2>What wearers say</h2><p class="src">No wearer reviews yet for this one.</p></div>';
     }
     return '<div class="wearers"><h2>What wearers say</h2><p class="src">Summary of ' + e(w.src) + '.</p><dl>' +
       w.pts.map(function (x) { return '<dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd>'; }).join("") +
