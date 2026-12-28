@@ -533,6 +533,7 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;color:var(--mute
   <div class="speed" id="speed"></div>
 </div></footer>
 
+<script src="/wear.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <div id="ssr" class="wrap"><nav aria-label="Shop"><a href="/">Home</a> · <a href="/collection/winter">Winter warmers</a> · <a href="/collection/oud">Oud lovers</a> · <a href="/collection/evening">Evening &amp; date night</a> · <a href="/collection/sweet">Sweet tooth</a> · <a href="/collection/fresh">Fresh &amp; daytime</a> · <a href="/collection/floral">Florals</a> · <a href="/collection/under30">Under £30</a> · <a href="/guides">Perfume guides</a> · <a href="/wholesale">Wholesale</a> · <a href="/cheltenham-perfume-shop">Cheltenham perfume shop</a> · <a href="/contact">Contact</a></nav><p><a href="/">Home</a> › <a href="/brand/loui-martin">Loui Martin</a></p><h1>Loui Martin Sandal Wood</h1><p>Eau de Parfum 100ml</p><p><strong>£30.00</strong> · In stock · Brand new, unused</p><img src="https://static.wixstatic.com/media/774748_d967fc60a9664eff99a0491eb9a3edee~mv2.webp" alt="Loui Martin Sandal Wood – Eau de Parfum 100ml" width="600" height="720"><p>By <a href="/brand/loui-martin">Loui Martin</a></p><p>Scent family: Woody Spicy</p><p>Key notes</p><p>Top: Saffron</p><p>Heart: Chestnut, lavender</p><p>Base: Cedarwood, sandalwood, vanilla</p><p>What it smells like: It opens with warm, spicy saffron. A smooth heart of chestnut and lavender dries down to creamy cedarwood, sandalwood and vanilla.</p><p>Similar scent style: A warm, creamy sandalwood scent with a saffron opening and a soft vanilla finish.</p><p>Standard UK delivery £3.99, free over £25. Dispatched from Cheltenham in 2 to 4 business days. 14-day returns on unopened items.</p><h2>More from Loui Martin</h2><ul><li><a href="/product/vanilla-latte-by-loui-martin-unisex-extrait-de-parfum-100ml">Vanilla Latte by Loui Martin</a> Unisex Extrait de Parfum 100ml – £36.00</li><li><a href="/product/hibiscus-intense-by-loui-martin-unisex-eau-de-parfum-100ml">Hibiscus Intense by Loui Martin</a> Unisex Extrait de Parfum 100ml – £36.00</li><li><a href="/product/patchouli-magnificent-by-loui-martin-unisex-eau-de-parfum-100ml">Patchouli Magnificent by Loui Martin</a> Unisex Extrait de Parfum 100ml – £36.00</li><li><a href="/product/ginger-breeze-by-loui-martin-unisex-100ml">Ginger Breeze by Loui Martin</a> Unisex Extrait de Parfum 100ml – £36.00</li><li><a href="/product/loui-martin-candy-dream-womens-extrait-de-parfum-100ml">Loui Martin Candy Dream</a> Women&#x27;s Extrait de Parfum 100ml – £32.00</li><li><a href="/product/loui-martin-obsidian-leather-unisex-eau-de-parfum-100ml">Loui Martin Obsidian Leather</a> Unisex Eau de Parfum 100ml – £44.00</li></ul></div><script>(function(){var x=document.getElementById("ssr");if(x){x.remove();}})();</script>
 <script>
@@ -853,7 +854,7 @@ function renderProduct(p){
   $("product").innerHTML='<a class="back" href="#'+(p.t==="s"?"spirits":"perfumes")+'">← Back to '+(p.t==="s"?"spirits":"all fragrances")+'</a>'+
     '<div class="pp-in"><div class="gal"><div class="pic" id="pp-pic">'+pic(p,0,800,800,"(max-width:820px) 92vw,600px","fit")+'</div>'+thumbs+'</div>'+
     '<div class="info"><div class="label">'+(p.b?'<button class="brandlink" type="button" data-brand="'+esc(p.b)+'">'+esc(p.b)+'</button> · ':'')+esc(p.f||(p.t==="s"?"Spirit":"Fragrance"))+'</div><h1>'+esc(short(p))+'</h1><div class="size">'+esc(p.z)+'</div>'+buy+
-    (wearFor(p).length?'<div class="wear">'+wearFor(p).map(function(w){return '<span>'+esc(w)+'</span>';}).join("")+'</div>':'')+(notes?'<dl class="notes">'+notes+'</dl>':'')+'<div class="desc">'+(desc||(p.t==="s"?"":'<p>We do not have confirmed scent notes for this fragrance yet.</p>'))+'</div></div></div>';
+    (wearFor(p).length?'<div class="wear">'+wearFor(p).map(function(w){return '<span>'+esc(w)+'</span>';}).join("")+'</div>':'')+(notes?'<dl class="notes">'+notes+'</dl>':'')+'<div class="desc">'+(desc||(p.t==="s"?"":'<p>We do not have confirmed scent notes for this fragrance yet.</p>'))+'</div>'+(window.wearBox&&p.t!=="s"?wearBox(p)+joinBox():'')+'</div></div>';
   var sim=similar(p,4),house=p.b?perf.filter(function(x){return x.b===p.b&&x!==p&&sim.indexOf(x)<0;}).slice(0,4):[];
   if(!sim.length&&p.g){sim=perf.filter(function(x){return x.g===p.g&&x!==p&&house.indexOf(x)<0;}).slice(0,4);}
   if(sim.length){$("product").insertAdjacentHTML("beforeend",'<div class="more"><h2>If you like this, try</h2><div class="grid">'+sim.map(card).join("")+'</div></div>');}
@@ -913,9 +914,9 @@ renderBasket();
 document.addEventListener("submit",function(e){
   var nf=e.target.closest("[data-news]");if(!nf){return;}
   e.preventDefault();
-  var v=$("news-email").value.trim(),m=nf.nextElementSibling,btn=nf.querySelector("button");
+  var ne=nf.querySelector("input[type=email]"),nc=nf.querySelector("input[type=checkbox]"),v=ne.value.trim(),m=nf.nextElementSibling,btn=nf.querySelector("button");
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent="Enter a full email address, like name@example.com.";return;}
-  if(!$("news-consent").checked){m.textContent="Please tick the box to agree to receive our emails.";return;}
+  if(!nc.checked){m.textContent="Please tick the box to agree to receive our emails.";return;}
   if(!LIVE){m.textContent="On the real site this would add "+v+" to the new arrivals list. Nothing was saved here.";return;}
   btn.disabled=true;m.textContent="Adding you…";
   token().then(function(tok){return jf("/form-submission-service/v4/submissions",{submission:{formId:"e784b022-3d57-4bea-b709-a6c2bb3024f5",submissions:{email_news:v,subscribe_news:true}}},tok);})
