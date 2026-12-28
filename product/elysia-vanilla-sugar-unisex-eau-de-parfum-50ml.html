@@ -20,7 +20,7 @@ if(c.c&&!window.__ssC){window.__ssC=1;var w=document.createElement('script');w.i
 if(window.SSC)window.ssLoad(window.SSC);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Elysia Vanilla Sugar Perfume – Unisex EDP 50ml – £16 | Saffron &amp; Still</title>
+<title>Elysia Vanilla Sugar Perfume – Unisex EDP 50ml – £16</title>
 <meta name="description" content="Buy Elysia Vanilla Sugar Unisex Eau de Parfum 50ml for £16 in the UK. Like a cosy hug – creamy vanilla and soft jasmine deepen into rich brown sugar and tonka, finishing on warm amber and musk. Sealed and brand new, with free UK delivery over £25.">
 <link rel="canonical" href="https://saffronstill.com/product/elysia-vanilla-sugar-unisex-eau-de-parfum-50ml">
 <link rel="preconnect" href="https://static.wixstatic.com">
@@ -393,7 +393,7 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;color:var(--mute
 </style>
 <meta property="og:site_name" content="Saffron &amp; Still">
 <meta property="og:type" content="product">
-<meta property="og:title" content="Elysia Vanilla Sugar Perfume – Unisex EDP 50ml – £16 | Saffron &amp; Still">
+<meta property="og:title" content="Elysia Vanilla Sugar Perfume – Unisex EDP 50ml – £16">
 <meta property="og:description" content="Buy Elysia Vanilla Sugar Unisex Eau de Parfum 50ml for £16 in the UK. Like a cosy hug – creamy vanilla and soft jasmine deepen into rich brown sugar and tonka, finishing on warm amber and musk. Sealed and brand new, with free UK delivery over £25.">
 <meta property="og:url" content="https://saffronstill.com/product/elysia-vanilla-sugar-unisex-eau-de-parfum-50ml">
 <meta property="og:locale" content="en_GB">
@@ -1014,7 +1014,7 @@ function route(){
   var was=$("home").hidden;
   show("home");collIntro(w.mood||"");
   if(w.mood){if(mood!==w.mood){mood=w.mood;brand="";$("brandsel").value="";renderGrid();}var mm=moodOf(w.mood),cs=CSEO[w.mood];head(cs?cs[0]:mm[1]+" | Saffron & Still",cs?cs[1]:"Shop "+mm[1].toLowerCase()+" fragrances at Saffron & Still: "+mm[2].toLowerCase()+". Sealed, brand new, UK delivery from Cheltenham.","/collection/"+w.mood);}
-  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
+  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}if(w.brand&&$("shelf-h")){$("shelf-h").textContent=w.brand+" perfumes";}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
   else{if(PATHS&&(brand||(mood&&mood!=="saved"))&&location.pathname==="/"){brand="";mood="";$("brandsel").value="";renderGrid();}head(BASE_TITLE,BASE_DESC,"/");}
   renderRecent();
   var el=w.anchor&&$(w.anchor);

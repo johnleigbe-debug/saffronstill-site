@@ -20,8 +20,8 @@ if(c.c&&!window.__ssC){window.__ssC=1;var w=document.createElement('script');w.i
 if(window.SSC)window.ssLoad(window.SSC);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Saint Mario Louis Phantom Immortal Perfume – Unisex EDP 100ml – £50 | Saffron &amp; Still</title>
-<meta name="description" content="Buy Saint Mario Louis Phantom Immortal Unisex Eau de Parfum 100ml for £50 in the UK. It opens with juicy pineapple, bergamot, blackcurrant and apple. Sealed and brand new, with free UK delivery over £25.">
+<title>Saint Mario Louis Phantom Immortal Perfume – Unisex EDP 100ml – £50</title>
+<meta name="description" content="Buy Saint Mario Louis Phantom Immortal Unisex Eau de Parfum 100ml for £50 in the UK. It opens with juicy pineapple, bergamot, blackcurrant and apple.">
 <link rel="canonical" href="https://saffronstill.com/product/saint-mario-louis-phantom-immortal-eau-de-parfum-100ml">
 <link rel="preconnect" href="https://static.wixstatic.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -393,8 +393,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;color:var(--mute
 </style>
 <meta property="og:site_name" content="Saffron &amp; Still">
 <meta property="og:type" content="product">
-<meta property="og:title" content="Saint Mario Louis Phantom Immortal Perfume – Unisex EDP 100ml – £50 | Saffron &amp; Still">
-<meta property="og:description" content="Buy Saint Mario Louis Phantom Immortal Unisex Eau de Parfum 100ml for £50 in the UK. It opens with juicy pineapple, bergamot, blackcurrant and apple. Sealed and brand new, with free UK delivery over £25.">
+<meta property="og:title" content="Saint Mario Louis Phantom Immortal Perfume – Unisex EDP 100ml – £50">
+<meta property="og:description" content="Buy Saint Mario Louis Phantom Immortal Unisex Eau de Parfum 100ml for £50 in the UK. It opens with juicy pineapple, bergamot, blackcurrant and apple.">
 <meta property="og:url" content="https://saffronstill.com/product/saint-mario-louis-phantom-immortal-eau-de-parfum-100ml">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
@@ -1014,7 +1014,7 @@ function route(){
   var was=$("home").hidden;
   show("home");collIntro(w.mood||"");
   if(w.mood){if(mood!==w.mood){mood=w.mood;brand="";$("brandsel").value="";renderGrid();}var mm=moodOf(w.mood),cs=CSEO[w.mood];head(cs?cs[0]:mm[1]+" | Saffron & Still",cs?cs[1]:"Shop "+mm[1].toLowerCase()+" fragrances at Saffron & Still: "+mm[2].toLowerCase()+". Sealed, brand new, UK delivery from Cheltenham.","/collection/"+w.mood);}
-  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
+  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}if(w.brand&&$("shelf-h")){$("shelf-h").textContent=w.brand+" perfumes";}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
   else{if(PATHS&&(brand||(mood&&mood!=="saved"))&&location.pathname==="/"){brand="";mood="";$("brandsel").value="";renderGrid();}head(BASE_TITLE,BASE_DESC,"/");}
   renderRecent();
   var el=w.anchor&&$(w.anchor);

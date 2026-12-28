@@ -20,8 +20,8 @@ if(c.c&&!window.__ssC){window.__ssC=1;var w=document.createElement('script');w.i
 if(window.SSC)window.ssLoad(window.SSC);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tom &amp; Darin Perfumes UK | Saffron &amp; Still</title>
-<meta name="description" content="Shop 1 Tom &amp; Darin fragrance at Saffron &amp; Still, from £18.00. Sealed, brand new bottles with free UK delivery over £25.">
+<title>Tom and Darin Perfume UK – Havana Ice 100ml, £18 | Saffron &amp; Still</title>
+<meta name="description" content="Tom and Darin perfume in the UK: Havana Ice, a fresh lemon, green apple and marine Eau de Parfum, 100ml for £18. Sealed and brand new.">
 <link rel="canonical" href="https://saffronstill.com/brand/tom-and-darin">
 <link rel="preconnect" href="https://static.wixstatic.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -393,8 +393,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;color:var(--mute
 </style>
 <meta property="og:site_name" content="Saffron &amp; Still">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tom &amp; Darin Perfumes UK | Saffron &amp; Still">
-<meta property="og:description" content="Shop 1 Tom &amp; Darin fragrance at Saffron &amp; Still, from £18.00. Sealed, brand new bottles with free UK delivery over £25.">
+<meta property="og:title" content="Tom and Darin Perfume UK – Havana Ice 100ml, £18 | Saffron &amp; Still">
+<meta property="og:description" content="Tom and Darin perfume in the UK: Havana Ice, a fresh lemon, green apple and marine Eau de Parfum, 100ml for £18. Sealed and brand new.">
 <meta property="og:url" content="https://saffronstill.com/brand/tom-and-darin">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
@@ -1012,7 +1012,7 @@ function route(){
   var was=$("home").hidden;
   show("home");collIntro(w.mood||"");
   if(w.mood){if(mood!==w.mood){mood=w.mood;brand="";$("brandsel").value="";renderGrid();}var mm=moodOf(w.mood),cs=CSEO[w.mood];head(cs?cs[0]:mm[1]+" | Saffron & Still",cs?cs[1]:"Shop "+mm[1].toLowerCase()+" fragrances at Saffron & Still: "+mm[2].toLowerCase()+". Sealed, brand new, UK delivery from Cheltenham.","/collection/"+w.mood);}
-  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
+  else if(w.brand!==undefined){if(brand!==w.brand){brand=w.brand;$("brandsel").value=w.brand;renderGrid();}if(w.brand&&$("shelf-h")){$("shelf-h").textContent=w.brand+" perfumes";}head(w.brand?w.brand+" Perfumes UK | Saffron & Still":BASE_TITLE,"Shop "+(w.brand||"all")+" fragrances at Saffron & Still: brand new and unused, with UK delivery from Cheltenham.","/brand/"+slug(w.brand));}
   else{if(PATHS&&(brand||(mood&&mood!=="saved"))&&location.pathname==="/"){brand="";mood="";$("brandsel").value="";renderGrid();}head(BASE_TITLE,BASE_DESC,"/");}
   renderRecent();
   var el=w.anchor&&$(w.anchor);
